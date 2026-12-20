@@ -1,38 +1,56 @@
-# Conditional Statements in Python: Even or Odd Checker
+
+# Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
 ## 🎯 Aim
-To write a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
+To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
 
 ## 🧠 Algorithm
-1. Get an input from the user.
-2. Convert the input to an integer and store it in a variable `a`.
-3. Use the modulo operator `%` to check if `a % 2 == 0`.
-   - If true, print `"EVEN"`.
-   - Else, print `"ODD"`.
-4. End the program.
+1. Set variable `a` to the result of the expression `0 == True`.
 
-## 🧾 Program
-a = int(input("Enter a number: "))
+2. Set variable `b` to the result of the expression `False == False`.
 
-if a % 2 == 0:
+3. Set variable `c` to the result of the expression `True + True`.
 
-    print("EVEN")
-    
-else:
+4. Set variable `d` to the result of the expression `False + 9`.
 
-    print("ODD")
+5. Print the value of `a` with the label "a is".
+
+6. Print the value of `b` with the label "b is".
+
+7. Print the value of `c` with the label "c:".
+
+8. Print the value of `d` with the label "d:".
+
+## 💻 Program
+a = 0 == True
+
+b = False == False
+
+c = True + True
+
+d = False + 9
+
+
+print("a is", a)
+
+print("b is", b)
+
+print("c:", c)
+
+print("d:", d)
+
 
 ## Output
-Enter a number: 10
+a is False
 
-EVEN
+b is True
 
-Enter a number: 7
+c: 2
 
-ODD
+d: 9
 
 
-<img width="245" height="70" alt="Screenshot 2026-12-19 193216" src="https://github.com/user-attachments/assets/cfd1962a-21b5-411b-ba60-b047067e4506" />
+<img width="135" height="165" alt="Screenshot 2026-12-19 193252" src="https://github.com/user-attachments/assets/e144a551-480c-45ff-8e89-18bf12069a1e" />
 
 ## Result
-Thus, the Python program to check whether a given number is even or odd using if...else statements was executed successfully.
+Thus, the Python program to evaluate and print Boolean and arithmetic expressions involving True and False was executed successfully.
