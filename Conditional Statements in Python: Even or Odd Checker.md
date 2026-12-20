@@ -24,3 +24,4 @@ else:
 <img width="900" height="262" alt="image" src="https://github.com/user-attachments/assets/bea0d2ad-68d1-4144-b2c9-9ca2e331a4b1" />
 
 ## Result
+Thus, the Python program to create a complex number and print its real and imaginary parts was executed successfully.
